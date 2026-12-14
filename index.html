@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrainBloom | Student Learning Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Brain<span>Bloom.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#subjects">Subjects</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#tips">Study Tips</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">YOUR PERSONAL LEARNING APP</p>
+                <h1>Learn Better.<br><span>Achieve More.</span></h1>
+                <p class="hero-description">
+                    Welcome to BrainBloom, a simple learning hub where
+                    students can discover useful resources, improve their
+                    skills, and build better study habits.
+                </p>
+                <a href="#subjects" class="primary-btn">Explore Subjects</a>
+            </div>
+
+            <div class="hero-card">
+                <div class="book-icon">📚</div>
+                <h3>Your Learning Journey</h3>
+                <p>Small steps today lead to greater achievements tomorrow.</p>
+                <div class="progress-track">
+                    <div class="progress-fill"></div>
+                </div>
+                <small>Keep learning and growing!</small>
+            </div>
+        </section>
+
+        <section class="section" id="subjects">
+            <div class="section-heading">
+                <p class="tagline">WHAT YOU CAN LEARN</p>
+                <h2>Explore Subjects</h2>
+                <p>Discover different topics that can help you develop your knowledge and skills.</p>
+            </div>
+
+            <div class="subject-grid">
+                <article class="subject-card">
+                    <div class="subject-icon">💻</div>
+                    <h3>Information Technology</h3>
+                    <p>Learn about programming, web development, and computer technologies.</p>
+                    <button class="text-btn" data-category="Technology">Explore Resources →</button>
+                </article>
+
+                <article class="subject-card">
+                    <div class="subject-icon">🎨</div>
+                    <h3>Design Basics</h3>
+                    <p>Understand visual design, creativity, colors, and user interfaces.</p>
+                    <button class="text-btn" data-category="Design">Explore Resources →</button>
+                </article>
+
+                <article class="subject-card">
+                    <div class="subject-icon">📖</div>
+                    <h3>Study Skills</h3>
+                    <p>Build productive routines and improve your learning strategies.</p>
+                    <button class="text-btn" data-category="Study Skills">Explore Resources →</button>
+                </article>
+
+                <article class="subject-card">
+                    <div class="subject-icon">🚀</div>
+                    <h3>Career Preparation</h3>
+                    <p>Prepare for future opportunities through practical skills and career knowledge.</p>
+                    <button class="text-btn" data-category="Career">Explore Resources →</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="resources-section" id="resources">
+            <div class="section-heading">
+                <p class="tagline">LEARN SOMETHING NEW</p>
+                <h2>Learning Resources</h2>
+                <p>Search and filter useful websites to support your learning.</p>
+            </div>
+
+            <div class="resource-controls">
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search learning resources..."
+                    aria-label="Search resources"
+                >
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="All">All</button>
+                    <button class="filter-btn" data-filter="Technology">Technology</button>
+                    <button class="filter-btn" data-filter="Design">Design</button>
+                    <button class="filter-btn" data-filter="Study Skills">Study Skills</button>
+                    <button class="filter-btn" data-filter="Career">Career</button>
+                </div>
+            </div>
+
+            <p class="resource-count" id="resourceCount">Showing 8 resources</p>
+
+            <div class="resource-grid" id="resourceGrid">
+                <article class="resource-card" data-category="Technology">
+                    <span class="category">Technology</span>
+                    <h3>MDN Web Docs</h3>
+                    <p>Learn HTML, CSS, JavaScript, and other web development technologies.</p>
+                    <a href="https://mozilla.org"
+                       target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+                </article>
+
+                <article class="resource-card" data-category="Technology">
+                    <span class="category">Technology</span>
+                    <h3>JavaScript Guide</h3>
+                    <p>Explore JavaScript concepts and improve your programming knowledge.</p>
+                    <a href="https://mozilla.org"
+                       target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+                </article>
+
+                <article class="resource-card" data-category="Technology">
+                    <span class="category">Technology</span>
+                    <h3>W3Schools</h3>
+                    <p>Practice coding through beginner-friendly programming tutorials.</p>
+                    <a href="https://w3schools.com"
+                       target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+                </article>
+
+                <article class="resource-card" data-category="Design">
+                    <span class="category">Design</span>
+                    <h3>Figma</h3>
+                    <p>Discover tools and resources for interface and graphic design.</p>
+                    <a href="https://figma.com"
+                       target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+                </article>
+
+                <article class="resource-card" data-category="Design">
+                    <span class="category">Design</span>
+                    <h3>web.dev</h3>
+                    <p>Explore learning materials about modern web experiences and design.</p>
+                    <a href="https://web.dev"
+                       target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+                </article>
+
+                <article class="resource-card" data-category="Study Skills">
+                    <span class="category">Study Skills</span>
+                    <h3>Learning Center</h3>
+                    <p>Find helpful strategies for studying, writing, and learning effectively.</p>
+                    <a href="https://unc.edu"
+                       target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+                </article>
+
+                <article class="resource-card" data-category="Study Skills">
+                    <span class="category">Study Skills</span>
+                    <h3>Pomofocus</h3>
+                    <p>Stay focused and manage study sessions using a customizable Pomodoro timer.</p>
+                    <a href="https://pomofocus.io"
+                       target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+                </article>
+
+                <article class="resource-card" data-category="Career">
+                    <span class="category">Career</span>
+                    <h3>Coursera Career Guide</h3>
+                    <p>Explore career paths, resume tips, and in-demand skills for students.</p>
+                    <a href="https://coursera.org"
+                       target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+                </article>
+            </div>
+
+            <p class="empty-message" id="emptyMessage" hidden>
+                No matching learning resources found. Try another keyword or category.
+            </p>
+        </section>
+
+        <section class="section" id="tips">
+            <div class="section-heading">
+                <p class="tagline">BUILD BETTER HABITS</p>
+                <h2>Practical Study Tips</h2>
+                <p>Simple daily habits to help you stay consistent and retain what you learn.</p>
+            </div>
+
+            <div class="tips-grid">
+                <article class="tip-card">
+                    <span>01</span>
+                    <h3>Break Tasks Into Small Goals</h3>
+                    <p>Focus on one topic or module at a time instead of trying to study everything at once.</p>
+                </article>
+
+                <article class="tip-card">
+                    <span>02</span>
+                    <h3>Practice Actively</h3>
+                    <p>Build small projects, take notes in your own words, and test yourself regularly.</p>
+                </article>
+
+                <article class="tip-card">
+                    <span>03</span>
+                    <h3>Stay Consistent</h3>
+                    <p>Studying 30 to 45 minutes every day builds stronger retention than cramming.</p>
+                </article>
