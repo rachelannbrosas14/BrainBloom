@@ -29,13 +29,8 @@ jobs:
       - name: Validate JavaScript syntax
         run: node --check script.js
 
-      - name: Verify HTML structure and links
+      - name: Verify HTML references CSS and JS
         run: |
-          node -e '
-            const fs = require("fs");
-            const html = fs.readFileSync("index.html", "utf8").toLowerCase();
-            if (!html.includes("<!doctype html>")) throw new Error("Missing DOCTYPE");
-            if (!html.includes("style.css")) throw new Error("Missing style.css");
-            if (!html.includes("script.js")) throw new Error("Missing script.js");
-            console.log("All HTML, CSS, and JS checks passed!");
-          '
+          grep -qi "doctype html" index.html
+          grep -q "style.css" index.html
+          grep -q "script.js" index.html
