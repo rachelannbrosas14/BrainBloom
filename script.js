@@ -1,4 +1,4 @@
-
+﻿
 const searchInput = document.getElementById("searchInput");
 const filterButtons = document.querySelectorAll(".filter-btn");
 const resourceCards = document.querySelectorAll(".resource-card");
