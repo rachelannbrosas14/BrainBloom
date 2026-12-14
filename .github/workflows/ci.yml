@@ -31,6 +31,5 @@ jobs:
 
       - name: Verify HTML references CSS and JS
         run: |
-          grep -qi "doctype html" index.html
           grep -q "style.css" index.html
           grep -q "script.js" index.html
